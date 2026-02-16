@@ -1,9 +1,4 @@
 {
-  "mappings": [
-    "/:/"
-  ],
-  "includes": [
-    "/content/",
-    "/content/dam/"
-  ]
+  "mappings": ["/:/"],
+  "includes": ["/content/edsform_learning/", "/content/dam/"]
 }
