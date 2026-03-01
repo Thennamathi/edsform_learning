@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "mappings": [
 <<<<<<< HEAD
     "/content/aem-boilerplate/:/"
@@ -13,4 +14,8 @@
     "/content/dam/"
 >>>>>>> 6b82a04 (Initial commit)
   ]
+=======
+  "mappings": ["/:/"],
+  "includes": ["/content/edsform_learning/", "/content/dam/"]
+>>>>>>> dc461ac (update path.json)
 }
